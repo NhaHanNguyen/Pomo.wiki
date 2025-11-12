@@ -10,3 +10,12 @@ It's a time management method that cycles through intervals of focused productiv
 
 Pomo utilizes AI to streamline the Pomodoro method. During the first cycle of your Pomo session, there will be no countdown timer; you will simply work until you are feeling unproductive and pick up the phone. Once you pick up the phone and open another app, Pomo will record the approximate time you were focused, and it will be the baseline time for your day. Instead of the typical 25 minutes with 5-minute breaks, Pomo will adjust and shift depending on your day. This has been shown to increase productivity because attention spans are not stable throughout a day. To read more about it, take a look at this article: [Mind-wandering rates fluctuate across the day: evidence from an experience-sampling study](https://cognitiveresearchjournal.springeropen.com/articles/10.1186/s41235-018-0141-4)
 
+**Features**
+Login Screen:
+* Email field
+* Password field
+* Forgot password
+* Multi-factor authentication
+
+Home Screen: 
+* 
