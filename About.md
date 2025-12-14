@@ -18,4 +18,14 @@ Login Screen:
 * Multi-factor authentication
 
 Home Screen: 
-* 
+* Timer (hours : minutes)
+* Cycle counter
+* High score time
+* Auto/Manual Toggle
+* Reset button
+* Coins & Keys display (game)
+
+City Screen:
+* 2D interactive layout of city map
+   * Plots of land for sale
+   * Houses can be decorated 
